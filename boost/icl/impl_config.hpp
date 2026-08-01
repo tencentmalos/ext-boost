@@ -64,4 +64,3 @@ Copyright (c) 2009-2011: Joachim Faulhaber
 
 #endif // BOOST_ICL_IMPL_CONFIG_HPP_JOFA_091225
 
-

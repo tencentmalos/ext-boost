@@ -738,6 +738,7 @@ private:
 #pragma warning(pop)
 #endif
 
+
     template<class Type, bool absorbs_identities>
     struct on_total_absorbable<Type, false, absorbs_identities>
     {
@@ -1386,5 +1387,3 @@ struct is_total<icl::interval_base_map<SubType,DomainT,CodomainT,Traits,Compare,
 }} // namespace icl boost
 
 #endif
-
-

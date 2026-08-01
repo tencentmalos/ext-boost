@@ -1,7 +1,7 @@
-Boost libraries - trimmed down for Azahar
-========================================
+Boost libraries - trimmed down for Azahar and Cemu
+=================================================
 
-This is a subset of Boost v1.89.0 generated using the bcp tool. To get a list of boost modules guaranteed to exist, check the build script.
+This is a subset of Boost v1.90.0 generated using the bcp tool. To get a list of boost modules guaranteed to exist, check the build script.
 
 Updating this repo on Windows
 ===============================

@@ -1,16 +1,32 @@
 bcp ^
     boost/asio.hpp ^
+    boost/algorithm/string.hpp ^
+    boost/algorithm/string/replace.hpp ^
     boost/circular_buffer.hpp ^
     boost/container/flat_map.hpp ^
     boost/container/flat_set.hpp ^
     boost/container/small_vector.hpp ^
     boost/container/static_vector.hpp ^
+    boost/container_hash/hash.hpp ^
+    boost/context/detail/fcontext.hpp ^
     boost/crc.hpp ^
     boost/date_time/posix_time/posix_time.hpp ^
     boost/hana/string.hpp ^
+    boost/heap/fibonacci_heap.hpp ^
     boost/icl/interval_map.hpp ^
+    boost/icl/interval_set.hpp ^
+    boost/icl/separate_interval_set.hpp ^
+    boost/icl/split_interval_map.hpp ^
+    boost/intrusive/list.hpp ^
+    boost/intrusive/rbtree.hpp ^
+    boost/intrusive/set.hpp ^
+    boost/pool/pool.hpp ^
+    boost/pool/pool_alloc.hpp ^
+    boost/pool/poolfwd.hpp ^
+    boost/functional/hash.hpp ^
     boost/locale/encoding_utf.hpp ^
     boost/optional.hpp ^
+    boost/process/v1/async_pipe.hpp ^
     boost/range/algorithm/ ^
     boost/range/algorithm_ext/ ^
     boost/smart_ptr/intrusive_ptr.hpp ^
@@ -40,4 +56,5 @@ bcp ^
     boost/url/ ^
     boost/uuid/uuid_generators.hpp ^
     boost/uuid/uuid_io.hpp ^
+    libs/context/src/ ^
     --boost="%1" .
